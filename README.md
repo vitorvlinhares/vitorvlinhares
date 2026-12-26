@@ -15,8 +15,8 @@ At GreenTech Solutions, I lead the development of **GreenData Pro**, a platform 
 <p><sub>Laravel · React · TypeScript · Stripe</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/vitorvlinhares/Planejamento-de-Rotas-Inteligente-com-Busca-A-"><img src="assets/route-planner.png" alt="Shortest route drawn over the road network of Fortaleza"></a>
-<h3><a href="https://github.com/vitorvlinhares/Planejamento-de-Rotas-Inteligente-com-Busca-A-">A* route planner</a></h3>
+<a href="https://github.com/vitorvlinhares/astar-route-planner"><img src="assets/route-planner.png" alt="Shortest route drawn over the road network of Fortaleza"></a>
+<h3><a href="https://github.com/vitorvlinhares/astar-route-planner">A* route planner</a></h3>
 <p>A* written from scratch on Fortaleza's real road network. It matches Dijkstra's shortest distances while expanding 5 to 20 times fewer nodes.</p>
 <p><sub>Python · OSMnx · NetworkX</sub></p>
 </td>
