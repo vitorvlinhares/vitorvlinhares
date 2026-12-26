@@ -1,8 +1,8 @@
 # Vitor Linhares
 
-**Product engineer and tech lead.** I build B2B SaaS from requirements to production and lead the team.
+**Full-stack engineer and tech lead**, focused on product engineering, software architecture and hands-on development.
 
-At GreenTech Solutions, I lead the development of **GreenData Pro**, a platform that environmental companies use to manage field and laboratory data. Its code is private, so the projects below show how I work.
+At GreenTech Solutions, I lead the development of **GreenData Pro**, a multi-tenant SaaS platform for environmental operations. I work mostly on the web app and APIs, building features for sample tracking, laboratory results, quality control and reporting. Our team also builds a mobile app for collecting data offline in the field.
 
 ## Selected work
 
@@ -26,7 +26,7 @@ At GreenTech Solutions, I lead the development of **GreenData Pro**, a platform 
 ## What I work with
 
 **Backend** Laravel, PHP, PostgreSQL<br>
-**Frontend and mobile** React, TypeScript, Flutter<br>
+**Frontend** React, TypeScript<br>
 **Cloud** AWS, Docker, GitHub Actions
 
 ## Next
